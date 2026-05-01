@@ -1,0 +1,2 @@
+# Check if player is holding TNT and off-hand is Flint and Steel
+execute as @a[nbt={equipment:{offhand:{id:"minecraft:flint_and_steel"}}, SelectedItem:{id:"minecraft:tnt"}}] at @s run function boomboom:deploy_tnt
